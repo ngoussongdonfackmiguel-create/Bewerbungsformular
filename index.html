@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Meine Homepage</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>Miguel</h1>
+
+<img class="profil" src="images/i1.jpeg" alt="Mein Foto" width="120">
+
+<p>Ich bin Informatikstudent im zweiten Semester.</p>
+<p>Ich interessiere mich für Webtechnologien und Programmierung.</p>
+
+<ul>
+    <li>Lesen</li>
+    <li>Fußball spielen</li>
+    <li>Programmieren</li>
+</ul>
+
+<p>
+<a href="https://www.th-brandenburg.de/">
+    <img src="images/a.png" alt="TH Brandenburg Logo" width="180">
+</a>
+</p>
+
+<hr>
+
+<h2>Bewerbungsformular für eine Informatik-Stelle</h2>
+
+<form action="cgi-bin/analyse.cgi" method="post">
+
+    <p>
+        <label>Vorname und Nachname:</label><br>
+        <input type="text" name="name" required>
+    </p>
+
+    <p>
+        <label>Alter:</label><br>
+        <input type="number" name="alter" required>
+    </p>
+
+    <p>
+        <label>Höchster Abschluss:</label><br>
+        <select name="abschluss" required>
+            <option value="">Bitte wählen</option>
+            <option value="Abitur">Abitur</option>
+            <option value="Ausbildung">Ausbildung</option>
+  <option value="Bachelor">Bachelor</option>
+            <option value="Master">Master</option>
+            <option value="Doktor">Doktor</option>
+        </select>
+    </p>
+
+    <p>
+        <label>Fachrichtung:</label><br>
+        <input type="text" name="fachrichtung" required>
+    </p>
+
+    <p>
+        <label>Deutschkenntnisse:</label><br>
+        <select name="deutsch" required>
+            <option value="">Bitte wählen</option>
+            <option value="A1">A1</option>
+            <option value="A2">A2</option>
+            <option value="B1">B1</option>
+            <option value="B2">B2</option>
+            <option value="C1">C1</option>
+            <option value="C2">C2</option>
+        </select>
+    </p>
+
+    <p>
+        <input type="submit" value="Bewerbung absenden">
+    </p>
+
+</form>
+
+</body>
+</html>
